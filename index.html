@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============ SEO ============ -->
+  <title>Mustafa Lotfy — Senior .NET Backend Developer</title>
+  <meta name="description" content="Mustafa Lotfy is a Senior .NET Backend Developer with 5+ years building scalable, high-performance web applications and RESTful APIs with ASP.NET Core, DDD, and clean architecture. Based in Cairo, Egypt." />
+  <meta name="author" content="Mustafa Lotfy" />
+  <meta name="keywords" content="Mustafa Lotfy, .NET Developer, Backend Developer, ASP.NET Core, C#, Web API, Software Engineer, Cairo, Egypt, DDD, SOLID, Entity Framework" />
+  <meta name="theme-color" content="#512BD4" />
+  <link rel="canonical" href="https://mustafalotfyghoneim.github.io/" />
+
+  <!-- ============ Open Graph ============ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mustafa Lotfy — Senior .NET Backend Developer" />
+  <meta property="og:description" content="5+ years building scalable APIs and enterprise systems with ASP.NET Core, DDD, and clean architecture. Author of the NetWave NuGet package." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:url" content="https://mustafalotfyghoneim.github.io/" />
+  <meta property="og:site_name" content="Mustafa Lotfy Portfolio" />
+
+  <!-- ============ Twitter ============ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mustafa Lotfy — Senior .NET Backend Developer" />
+  <meta name="twitter:description" content="5+ years building scalable APIs and enterprise systems with ASP.NET Core, DDD, and clean architecture." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+
+  <!-- ============ Favicon (inline monogram) ============ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23512BD4'/><text x='50' y='68' font-family='monospace' font-size='52' font-weight='700' fill='white' text-anchor='middle'>ML</text></svg>" />
+
+  <!-- ============ Fonts ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ============ Font Awesome ============ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+
+  <!-- ============ Styles ============ -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ============ Structured Data (JSON-LD) ============ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mustafa Lotfy Abdel Aziz Ghoneim",
+    "alternateName": "Mustafa Lotfy",
+    "jobTitle": "Senior .NET Backend Developer",
+    "description": "Senior .NET Backend Developer with 5+ years of experience building scalable web applications and RESTful APIs with ASP.NET Core.",
+    "image": "https://mustafalotfyghoneim.github.io/assets/profile.jpg",
+    "url": "https://mustafalotfyghoneim.github.io/",
+    "email": "mailto:mustafalotfyg@gmail.com",
+    "telephone": "+201550789667",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cairo",
+      "addressCountry": "Egypt"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/mustafalotfy",
+      "https://github.com/MustafaLotfyGhoneim"
+    ],
+    "knowsAbout": [
+      "C#", ".NET", "ASP.NET Core", "RESTful APIs", "Entity Framework Core",
+      "Domain-Driven Design", "SOLID Principles", "SignalR", "SQL Server", "Redis"
+    ],
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Information Technology Institute (ITI), Menoufia"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Faculty of Science, Menoufia University"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#hero" class="skip-link">Skip to content</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="brand" aria-label="Mustafa Lotfy — home">
+        <span class="brand__mark">ML</span>
+        <span class="brand__name">Mustafa&nbsp;Lotfy</span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <a href="assets/Mustafa-Lotfy-CV.pdf" download class="btn btn--sm btn--ghost nav__cv">
+          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Resume
+        </a>
+        <button class="icon-btn nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow"><span class="eyebrow__slash">//</span> senior .net backend developer</p>
+          <h1 class="hero__name">Mustafa Lotfy</h1>
+          <p class="hero__role">
+            I build <span class="grad">scalable back-ends</span><br class="hide-mobile" />
+            and clean, reliable APIs.
+          </p>
+          <p class="hero__summary">
+            .NET engineer with 5+ years designing and shipping high-performance web
+            applications and RESTful APIs. I care about clean architecture, SOLID code,
+            and systems that hold up under real load. Author of the
+            <a href="https://www.nuget.org/packages/NetWave" target="_blank" rel="noopener">NetWave</a> NuGet package.
+          </p>
+
+          <div class="hero__cta">
+            <a href="assets/Mustafa-Lotfy-CV.pdf" download class="btn btn--primary">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Get in touch
+            </a>
+          </div>
+
+          <div class="hero__socials" aria-label="Social links">
+            <a href="mailto:mustafalotfyg@gmail.com" class="social" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/mustafalotfy" target="_blank" rel="noopener" class="social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/MustafaLotfyGhoneim" target="_blank" rel="noopener" class="social" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal" aria-label="Profile card">
+          <div class="pcard">
+            <div class="pcard__status"><span class="dot"></span> Open to work</div>
+            <div class="pcard__photo">
+              <img src="assets/profile.jpg" alt="Portrait of Mustafa Lotfy" width="375" height="448" loading="eager" />
+            </div>
+            <div class="pcard__code" aria-hidden="true">
+              <span class="c-key">public class</span> <span class="c-cls">Developer</span> {<br />
+              &nbsp;&nbsp;<span class="c-key">string</span> Name = <span class="c-str">"Mustafa Lotfy"</span>;<br />
+              &nbsp;&nbsp;<span class="c-key">string</span> Stack = <span class="c-str">".NET / C#"</span>;<br />
+              &nbsp;&nbsp;<span class="c-key">int</span> Years = <span class="c-num">5</span>;<br />
+              }
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero__stats container reveal">
+        <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__plus">+</span><span class="stat__label">Years experience</span></div>
+        <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__plus">+</span><span class="stat__label">Projects shipped</span></div>
+        <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Companies</span></div>
+        <div class="stat"><span class="stat__num-text">NetWave</span><span class="stat__label">NuGet author</span></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> about me</p>
+        <h2 class="section__title">Engineering back-ends that don't break.</h2>
+
+        <div class="about__grid">
+          <div class="about__lead reveal">
+            <p>
+              I'm a Cairo-based .NET developer who has spent the last five years deep in
+              server-side work — designing APIs, modelling domains, and keeping
+              enterprise systems fast and maintainable. My focus is the backend: the
+              data flow, the architecture, and the details that decide whether an
+              application scales gracefully or falls over.
+            </p>
+            <p>
+              I've delivered production systems for government-integrated platforms,
+              transport operations, and marketplace products, working across the full
+              .NET stack from ASP.NET Core Web APIs to real-time features with SignalR.
+              I lean heavily on Domain-Driven Design, the Repository pattern, and SOLID
+              principles to keep code clean long after the first release.
+            </p>
+            <p>
+              Outside client work, I maintain <strong>NetWave</strong>, a NuGet utility
+              package that streamlines logging, caching, and API integrations for other
+              .NET developers.
+            </p>
+          </div>
+
+          <div class="about__expertise reveal">
+            <h3 class="about__subhead">Areas of expertise</h3>
+            <ul class="checklist">
+              <li><i class="fa-solid fa-check"></i> RESTful API design &amp; ASP.NET Core</li>
+              <li><i class="fa-solid fa-check"></i> Domain-Driven Design &amp; clean architecture</li>
+              <li><i class="fa-solid fa-check"></i> Real-time systems with SignalR</li>
+              <li><i class="fa-solid fa-check"></i> Enterprise & third-party integrations</li>
+              <li><i class="fa-solid fa-check"></i> Performance tuning &amp; caching (Redis)</li>
+              <li><i class="fa-solid fa-check"></i> Database design with SQL Server &amp; EF Core</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> technical skills</p>
+        <h2 class="section__title">The stack I work with.</h2>
+
+        <div class="skills__grid">
+          <!-- Cards populated here; keep in sync with README for easy edits -->
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-server"></i><h3>Backend Development</h3></div>
+            <div class="tags">
+              <span>C# / .NET</span><span>ASP.NET Core</span><span>ASP.NET Web APIs</span>
+              <span>Entity Framework Core</span><span>LINQ</span><span>OOP</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-cubes"></i><h3>Architecture &amp; Patterns</h3></div>
+            <div class="tags">
+              <span>Domain-Driven Design</span><span>Repository Pattern</span><span>MVVM</span>
+              <span>SOLID Principles</span><span>Design Patterns</span><span>REST / JSON</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-database"></i><h3>Databases &amp; Caching</h3></div>
+            <div class="tags">
+              <span>SQL Server</span><span>Entity Framework</span><span>Redis</span><span>Firebase</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-code"></i><h3>Frontend Development</h3></div>
+            <div class="tags">
+              <span>Angular 9+</span><span>JavaScript</span><span>jQuery</span><span>HTML5</span>
+              <span>CSS3</span><span>Bootstrap</span><span>AJAX</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-tower-broadcast"></i><h3>Messaging &amp; Integrations</h3></div>
+            <div class="tags">
+              <span>SignalR</span><span>RabbitMQ</span><span>Hangfire</span>
+              <span>ABP Framework</span><span>SharePoint</span><span>JDE Integration</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-screwdriver-wrench"></i><h3>Tools &amp; DevOps</h3></div>
+            <div class="tags">
+              <span>Git</span><span>TFS</span><span>NuGet</span><span>Visual Studio</span>
+              <span>Debugging</span><span>Performance Tuning</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> work experience</p>
+        <h2 class="section__title">Where I've built things.</h2>
+
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3 class="tl-role">.NET Full-Stack Web Developer</h3>
+                  <p class="tl-company">Seen Solutions</p>
+                </div>
+                <span class="tl-date">Jun 2023 — Present</span>
+              </div>
+              <ul class="tl-list">
+                <li>Develop and maintain full-stack web applications using .NET Core, ASP.NET Web APIs, and modern frontend frameworks.</li>
+                <li>Design and implement RESTful APIs for seamless frontend–backend communication.</li>
+                <li>Build responsive interfaces with HTML5, CSS3, JavaScript, and Bootstrap.</li>
+                <li>Apply the MVC pattern for a robust, maintainable application architecture.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3 class="tl-role">Backend .NET Developer</h3>
+                  <p class="tl-company">BlackStoneeit</p>
+                </div>
+                <span class="tl-date">Jan 2022 — May 2023</span>
+              </div>
+              <ul class="tl-list">
+                <li>Designed and developed backend functionality for enterprise-level applications.</li>
+                <li>Built and maintained RESTful APIs with ASP.NET Core and integrated SignalR for real-time features.</li>
+                <li>Delivered SharePoint and JDE integrations for seamless cross-system data flow.</li>
+                <li>Implemented Domain-Driven Design and the Repository pattern on the ABP Framework, applying SOLID principles throughout.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3 class="tl-role">Backend .NET Developer</h3>
+                  <p class="tl-company">Databand</p>
+                </div>
+                <span class="tl-date">Mar 2021 — Dec 2021</span>
+              </div>
+              <ul class="tl-list">
+                <li>Built and maintained RESTful APIs using ASP.NET Core.</li>
+                <li>Used Entity Framework for efficient database management and integration.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> selected projects</p>
+        <h2 class="section__title">Systems I've shipped.</h2>
+
+        <div class="projects__grid">
+          <article class="project reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-scale-balanced project__icon"></i>
+              <span class="project__date">2023 — Present</span>
+            </div>
+            <h3 class="project__title">Bankruptcy Management System</h3>
+            <p class="project__desc">
+              A government-integrated platform for handling bankruptcy cases at scale,
+              with a backend built for high throughput and reliability.
+            </p>
+            <ul class="project__points">
+              <li>Integrated with the Absher Platform (K.S.A) for secure data exchange.</li>
+              <li>Built dynamic user flows with ASP.NET MVC 4.8 and AJAX.</li>
+              <li>Tuned for performance and scale across large case volumes.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>ASP.NET MVC 4.8</span><span>AJAX</span><span>Absher API</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-taxi project__icon"></i>
+              <span class="project__date">2022 — 2023</span>
+            </div>
+            <h3 class="project__title">Dubai Taxi Corporation (DTC)</h3>
+            <p class="project__desc">
+              An internal operations platform to manage taxi services for clients and
+              drivers, with live updates and enterprise data sync.
+            </p>
+            <ul class="project__points">
+              <li>Real-time driver and dispatch updates powered by SignalR.</li>
+              <li>JDE integration for synchronized enterprise data.</li>
+              <li>Accommodation-management features for staff and drivers.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>ASP.NET Core</span><span>SignalR</span><span>JDE</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-handshake-angle project__icon"></i>
+              <span class="project__date">2020 — 2021</span>
+            </div>
+            <h3 class="project__title">Xlkhdma Marketplace</h3>
+            <p class="project__desc">
+              A services marketplace connecting craftsmen with customers, focused on
+              clear communication and smooth service management.
+            </p>
+            <ul class="project__points">
+              <li>Backend built with ASP.NET MVC and ASP.NET Web APIs.</li>
+              <li>Service listing, booking, and messaging workflows.</li>
+              <li>Designed for straightforward client–craftsman coordination.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>ASP.NET MVC</span><span>Web APIs</span><span>SQL Server</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> certificates &amp; achievements</p>
+        <h2 class="section__title">Verified along the way.</h2>
+
+        <div class="cert__grid" id="certGrid">
+          <!-- Cards are also generated/enhanced in script.js for the modal -->
+          <button class="cert reveal" data-img="assets/certificates/iti-dotnet-track.jpg"
+                  data-title="Full Stack Web Development using .NET Track"
+                  data-org="ITI — Ministry of Communications &amp; IT" data-date="Sep 2020 – Jan 2021">
+            <span class="cert__thumb"><img src="assets/certificates/iti-dotnet-track.jpg" alt="ITI .NET Full Stack certificate" loading="lazy" /></span>
+            <span class="cert__meta">
+              <span class="cert__title">Full Stack Web Development — .NET Track</span>
+              <span class="cert__org">ITI · Ministry of Comms &amp; IT</span>
+            </span>
+          </button>
+
+          <button class="cert reveal" data-img="assets/certificates/linkedin-learning-csharp.png"
+                  data-title="Learning C#" data-org="LinkedIn Learning" data-date="Nov 21, 2020">
+            <span class="cert__thumb"><img src="assets/certificates/linkedin-learning-csharp.png" alt="LinkedIn Learning C# certificate" loading="lazy" /></span>
+            <span class="cert__meta">
+              <span class="cert__title">Learning C#</span>
+              <span class="cert__org">LinkedIn Learning</span>
+            </span>
+          </button>
+
+          <button class="cert reveal" data-img="assets/certificates/linkedin-csharp-oop.png"
+                  data-title="C# Object-Oriented Programming Tips and Tricks" data-org="LinkedIn Learning" data-date="Oct 10, 2020">
+            <span class="cert__thumb"><img src="assets/certificates/linkedin-csharp-oop.png" alt="LinkedIn C# OOP certificate" loading="lazy" /></span>
+            <span class="cert__meta">
+              <span class="cert__title">C# OOP Tips &amp; Tricks</span>
+              <span class="cert__org">LinkedIn Learning</span>
+            </span>
+          </button>
+
+          <button class="cert reveal" data-img="assets/certificates/linkedin-javascript.png"
+                  data-title="Learning the JavaScript Language" data-org="LinkedIn Learning" data-date="Oct 10, 2020">
+            <span class="cert__thumb"><img src="assets/certificates/linkedin-javascript.png" alt="LinkedIn JavaScript certificate" loading="lazy" /></span>
+            <span class="cert__meta">
+              <span class="cert__title">Learning the JavaScript Language</span>
+              <span class="cert__org">LinkedIn Learning</span>
+            </span>
+          </button>
+
+          <button class="cert reveal" data-img="assets/certificates/iti-upwork-freelancer.jpg"
+                  data-title="Getting Started as a Freelancer (Upwork)" data-org="ITI · Mahara-Tech" data-date="2020">
+            <span class="cert__thumb"><img src="assets/certificates/iti-upwork-freelancer.jpg" alt="ITI Mahara-Tech freelancer certificate" loading="lazy" /></span>
+            <span class="cert__meta">
+              <span class="cert__title">Getting Started as a Freelancer</span>
+              <span class="cert__org">ITI · Mahara-Tech</span>
+            </span>
+          </button>
+
+          <div class="cert cert--note reveal">
+            <div class="cert__notewrap">
+              <i class="fa-solid fa-award"></i>
+              <span class="cert__title">Author — NetWave NuGet Package</span>
+              <span class="cert__org">Published on NuGet.org · logging, caching &amp; API tooling for .NET</span>
+              <a href="https://www.nuget.org/packages/NetWave" target="_blank" rel="noopener" class="cert__link">View package <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> education</p>
+        <h2 class="section__title">Foundations.</h2>
+
+        <div class="edu__grid">
+          <article class="edu reveal">
+            <i class="fa-solid fa-laptop-code edu__icon"></i>
+            <div>
+              <h3 class="edu__degree">.NET Full-Stack Web Development Diploma</h3>
+              <p class="edu__school">Information Technology Institute (ITI), Menoufia</p>
+              <p class="edu__note">Intensive full-stack .NET track covering C#, ASP.NET, databases, and modern web development.</p>
+            </div>
+            <span class="edu__date">Sep 2020 — Jan 2021</span>
+          </article>
+
+          <article class="edu reveal">
+            <i class="fa-solid fa-graduation-cap edu__icon"></i>
+            <div>
+              <h3 class="edu__degree">Bachelor of Science</h3>
+              <p class="edu__school">Faculty of Science, Menoufia University</p>
+              <p class="edu__note">Scientific foundation in analytical thinking and problem-solving.</p>
+            </div>
+            <span class="edu__date">Sep 2012 — Sep 2017</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="eyebrow"><span class="eyebrow__slash">//</span> get in touch</p>
+        <h2 class="section__title">Let's build something solid.</h2>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <p class="contact__lead">
+              Open to backend and full-stack .NET roles, contract work, and interesting
+              product problems. The fastest way to reach me is email.
+            </p>
+            <ul class="contact__list">
+              <li>
+                <span class="ci-ic"><i class="fa-solid fa-envelope"></i></span>
+                <a href="mailto:mustafalotfyg@gmail.com">mustafalotfyg@gmail.com</a>
+              </li>
+              <li>
+                <span class="ci-ic"><i class="fa-brands fa-linkedin-in"></i></span>
+                <a href="https://www.linkedin.com/in/mustafalotfy" target="_blank" rel="noopener">linkedin.com/in/mustafalotfy</a>
+              </li>
+              <li>
+                <span class="ci-ic"><i class="fa-brands fa-github"></i></span>
+                <a href="https://github.com/MustafaLotfyGhoneim" target="_blank" rel="noopener">github.com/MustafaLotfyGhoneim</a>
+              </li>
+              <li>
+                <span class="ci-ic"><i class="fa-solid fa-location-dot"></i></span>
+                <span>Cairo, Egypt</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" placeholder="you@company.com" required />
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" placeholder="What are you working on?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send message
+            </button>
+            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand"><span class="brand__mark">ML</span> Mustafa Lotfy</span>
+      <p class="footer__copy">© <span id="year"></span> Mustafa Lotfy · Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer__socials">
+        <a href="mailto:mustafalotfyg@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/mustafalotfy" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/MustafaLotfyGhoneim" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= CERT MODAL ================= -->
+  <div class="modal" id="certModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <img class="modal__img" id="modalImg" src="" alt="" />
+      <div class="modal__meta">
+        <h3 id="modalTitle"></h3>
+        <p><span id="modalOrg"></span> · <span id="modalDate"></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="totop" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
