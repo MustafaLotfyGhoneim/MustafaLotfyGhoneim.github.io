@@ -6,7 +6,7 @@
 
   <!-- ============ SEO ============ -->
   <title>Mustafa Lotfy — Senior .NET Backend Developer</title>
-  <meta name="description" content="Mustafa Lotfy is a Senior .NET Backend Developer with 5+ years building scalable, high-performance web applications and RESTful APIs with ASP.NET Core, DDD, and clean architecture. Based in Cairo, Egypt." />
+  <meta name="description" content="Mustafa Lotfy is a Senior .NET Backend Developer with 5+ years building scalable enterprise applications and RESTful APIs with .NET 8, ASP.NET Core, and Angular 17+. Experienced in ERP and government platform integrations. Based in Cairo, Egypt." />
   <meta name="author" content="Mustafa Lotfy" />
   <meta name="keywords" content="Mustafa Lotfy, .NET Developer, Backend Developer, ASP.NET Core, C#, Web API, Software Engineer, Cairo, Egypt, DDD, SOLID, Entity Framework" />
   <meta name="theme-color" content="#512BD4" />
@@ -63,8 +63,9 @@
       "https://github.com/MustafaLotfyGhoneim"
     ],
     "knowsAbout": [
-      "C#", ".NET", "ASP.NET Core", "RESTful APIs", "Entity Framework Core",
-      "Domain-Driven Design", "SOLID Principles", "SignalR", "SQL Server", "Redis"
+      "C#", ".NET 8", "ASP.NET Core", "RESTful API Design", "Angular", "Entity Framework Core",
+      "Domain-Driven Design", "SOLID Principles", "SignalR", "Hangfire", "RabbitMQ",
+      "Microsoft Identity", "Active Directory", "SQL Server", "Redis", "ERP Integration"
     ],
     "alumniOf": [
       {
@@ -129,9 +130,10 @@
             and clean, reliable APIs.
           </p>
           <p class="hero__summary">
-            .NET engineer with 5+ years designing and shipping high-performance web
-            applications and RESTful APIs. I care about clean architecture, SOLID code,
-            and systems that hold up under real load. Author of the
+            .NET engineer with 5+ years designing and shipping scalable enterprise
+            applications and RESTful APIs consumed across web, mobile, ERP, and
+            government platforms. I care about clean architecture, SOLID code, and
+            systems that hold up under real load. Author of the
             <a href="https://www.nuget.org/packages/NetWave" target="_blank" rel="noopener">NetWave</a> NuGet package.
           </p>
 
@@ -172,7 +174,7 @@
       <div class="hero__stats container reveal">
         <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__plus">+</span><span class="stat__label">Years experience</span></div>
         <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__plus">+</span><span class="stat__label">Projects shipped</span></div>
-        <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Companies</span></div>
+        <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label">Companies</span></div>
         <div class="stat"><span class="stat__num-text">NetWave</span><span class="stat__label">NuGet author</span></div>
       </div>
     </section>
@@ -193,28 +195,32 @@
               application scales gracefully or falls over.
             </p>
             <p>
-              I've delivered production systems for government-integrated platforms,
-              transport operations, and marketplace products, working across the full
-              .NET stack from ASP.NET Core Web APIs to real-time features with SignalR.
-              I lean heavily on Domain-Driven Design, the Repository pattern, and SOLID
-              principles to keep code clean long after the first release.
+              I currently build enterprise applications with .NET 8, ASP.NET Core Web API,
+              and Angular 17+, including digital transformation projects for the Saudi
+              Society for Arts and Culture and the Muslim World League in Jeddah. Along the
+              way I've delivered integrations with ERP and national government platforms —
+              Odoo, JD Edwards, SharePoint, and Absher (K.S.A) — designing the contracts and
+              data models that let heterogeneous systems talk to each other reliably.
             </p>
             <p>
-              Outside client work, I maintain <strong>NetWave</strong>, a NuGet utility
-              package that streamlines logging, caching, and API integrations for other
-              .NET developers.
+              I lean heavily on Domain-Driven Design, the Repository pattern, and SOLID
+              principles to keep code clean long after the first release. Outside client
+              work, I maintain <strong>NetWave</strong>, a NuGet utility package that
+              streamlines logging, caching, and API integrations for other .NET developers.
             </p>
           </div>
 
           <div class="about__expertise reveal">
             <h3 class="about__subhead">Areas of expertise</h3>
             <ul class="checklist">
-              <li><i class="fa-solid fa-check"></i> RESTful API design &amp; ASP.NET Core</li>
+              <li><i class="fa-solid fa-check"></i> API design &amp; modeling (contract-first, OpenAPI)</li>
+              <li><i class="fa-solid fa-check"></i> .NET 8 &amp; ASP.NET Core Web API</li>
+              <li><i class="fa-solid fa-check"></i> ERP &amp; government platform integrations</li>
               <li><i class="fa-solid fa-check"></i> Domain-Driven Design &amp; clean architecture</li>
+              <li><i class="fa-solid fa-check"></i> Authentication with Identity &amp; Active Directory</li>
+              <li><i class="fa-solid fa-check"></i> Workflow automation (Hangfire, RabbitMQ)</li>
               <li><i class="fa-solid fa-check"></i> Real-time systems with SignalR</li>
-              <li><i class="fa-solid fa-check"></i> Enterprise & third-party integrations</li>
-              <li><i class="fa-solid fa-check"></i> Performance tuning &amp; caching (Redis)</li>
-              <li><i class="fa-solid fa-check"></i> Database design with SQL Server &amp; EF Core</li>
+              <li><i class="fa-solid fa-check"></i> SQL Server, EF Core &amp; Redis caching</li>
             </ul>
           </div>
         </div>
@@ -230,10 +236,19 @@
         <div class="skills__grid">
           <!-- Cards populated here; keep in sync with README for easy edits -->
           <article class="skillcard reveal">
+            <div class="skillcard__head"><i class="fa-solid fa-diagram-project"></i><h3>API Design &amp; Integration</h3></div>
+            <div class="tags">
+              <span>Contract-First Design</span><span>OpenAPI / Swagger</span><span>API Versioning</span>
+              <span>Resource Modeling</span><span>Multi-Platform APIs</span><span>ERP Integration</span>
+            </div>
+          </article>
+
+          <article class="skillcard reveal">
             <div class="skillcard__head"><i class="fa-solid fa-server"></i><h3>Backend Development</h3></div>
             <div class="tags">
-              <span>C# / .NET</span><span>ASP.NET Core</span><span>ASP.NET Web APIs</span>
+              <span>C# / .NET 8</span><span>ASP.NET Core</span><span>ASP.NET Web APIs</span>
               <span>Entity Framework Core</span><span>LINQ</span><span>OOP</span>
+              <span>ASP.NET Core Identity</span><span>Microsoft Identity</span>
             </div>
           </article>
 
@@ -255,16 +270,17 @@
           <article class="skillcard reveal">
             <div class="skillcard__head"><i class="fa-solid fa-code"></i><h3>Frontend Development</h3></div>
             <div class="tags">
-              <span>Angular 9+</span><span>JavaScript</span><span>jQuery</span><span>HTML5</span>
+              <span>Angular 17+</span><span>JavaScript</span><span>jQuery</span><span>HTML5</span>
               <span>CSS3</span><span>Bootstrap</span><span>AJAX</span>
             </div>
           </article>
 
           <article class="skillcard reveal">
-            <div class="skillcard__head"><i class="fa-solid fa-tower-broadcast"></i><h3>Messaging &amp; Integrations</h3></div>
+            <div class="skillcard__head"><i class="fa-solid fa-tower-broadcast"></i><h3>Messaging &amp; Enterprise Systems</h3></div>
             <div class="tags">
               <span>SignalR</span><span>RabbitMQ</span><span>Hangfire</span>
-              <span>ABP Framework</span><span>SharePoint</span><span>JDE Integration</span>
+              <span>ABP Framework</span><span>SharePoint</span><span>JD Edwards (JDE)</span>
+              <span>Odoo ERP</span><span>Active Directory (LDAP)</span>
             </div>
           </article>
 
@@ -292,15 +308,36 @@
               <div class="tl-head">
                 <div>
                   <h3 class="tl-role">.NET Full-Stack Web Developer</h3>
-                  <p class="tl-company">Seen Solutions</p>
+                  <p class="tl-company">Ejad Digital Solutions Co.</p>
                 </div>
-                <span class="tl-date">Jun 2023 — Present</span>
+                <span class="tl-date">Apr 2025 — Present</span>
               </div>
               <ul class="tl-list">
-                <li>Develop and maintain full-stack web applications using .NET Core, ASP.NET Web APIs, and modern frontend frameworks.</li>
-                <li>Design and implement RESTful APIs for seamless frontend–backend communication.</li>
-                <li>Build responsive interfaces with HTML5, CSS3, JavaScript, and Bootstrap.</li>
-                <li>Apply the MVC pattern for a robust, maintainable application architecture.</li>
+                <li>Build and maintain enterprise web applications using .NET 8, ASP.NET Core Web API, C#, and Angular 17+.</li>
+                <li>Implement authentication and authorization with ASP.NET Core Identity and Microsoft Identity, following modern security best practices.</li>
+                <li>Integrate Active Directory (LDAP) for centralized authentication and enterprise identity management.</li>
+                <li>Use Hangfire for background job processing, scheduling, and automated task execution.</li>
+                <li>Contribute to digital transformation projects for the Saudi Society for Arts and Culture (SASCA) and the Muslim World League (MWL), Jeddah.</li>
+                <li>Design and optimize RESTful APIs, database interactions, and business workflows; collaborate in Agile cross-functional teams.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3 class="tl-role">.NET Full-Stack Web Developer</h3>
+                  <p class="tl-company">Seen Solutions</p>
+                </div>
+                <span class="tl-date">Jun 2023 — Mar 2025</span>
+              </div>
+              <ul class="tl-list">
+                <li>Developed and maintained full-stack web applications using .NET Core, ASP.NET Web APIs, and modern frontend frameworks.</li>
+                <li>Designed and modeled RESTful APIs consumed across web, mobile, and third-party platforms, applying contract-first design, versioning, and OpenAPI/Swagger documentation.</li>
+                <li>Defined API contracts and integration standards for consistent behaviour across heterogeneous consumers.</li>
+                <li>Built responsive interfaces with HTML5, CSS3, JavaScript, and Bootstrap, applying the MVC pattern throughout.</li>
               </ul>
             </div>
           </article>
@@ -318,7 +355,8 @@
               <ul class="tl-list">
                 <li>Designed and developed backend functionality for enterprise-level applications.</li>
                 <li>Built and maintained RESTful APIs with ASP.NET Core and integrated SignalR for real-time features.</li>
-                <li>Delivered SharePoint and JDE integrations for seamless cross-system data flow.</li>
+                <li>Delivered cross-platform API integrations with SharePoint and JD Edwards (JDE) ERP, modeling data contracts and transformation layers for interoperability.</li>
+                <li>Designed automated orchestration workflows and event-driven pipelines using RabbitMQ and Hangfire.</li>
                 <li>Implemented Domain-Driven Design and the Repository pattern on the ABP Framework, applying SOLID principles throughout.</li>
               </ul>
             </div>
@@ -335,7 +373,7 @@
                 <span class="tl-date">Mar 2021 — Dec 2021</span>
               </div>
               <ul class="tl-list">
-                <li>Built and maintained RESTful APIs using ASP.NET Core.</li>
+                <li>Built and maintained RESTful APIs using ASP.NET Core, modeling endpoints and payload schemas for multiple consuming clients.</li>
                 <li>Used Entity Framework for efficient database management and integration.</li>
               </ul>
             </div>
@@ -353,16 +391,59 @@
         <div class="projects__grid">
           <article class="project reveal">
             <div class="project__top">
-              <i class="fa-solid fa-scale-balanced project__icon"></i>
-              <span class="project__date">2023 — Present</span>
+              <i class="fa-solid fa-mosque project__icon"></i>
+              <span class="project__date">Sep 2025 — Present</span>
             </div>
-            <h3 class="project__title">Bankruptcy Management System</h3>
+            <h3 class="project__title">Muslim World League (MWL)</h3>
+            <p class="project__subtitle">Internal Enterprise Request Management System</p>
             <p class="project__desc">
-              A government-integrated platform for handling bankruptcy cases at scale,
-              with a backend built for high throughput and reliability.
+              A full-stack enterprise platform supporting the organization's internal
+              digital operations and request workflows.
             </p>
             <ul class="project__points">
-              <li>Integrated with the Absher Platform (K.S.A) for secure data exchange.</li>
+              <li>Secure authentication and role-based authorization via Microsoft Identity.</li>
+              <li>RESTful APIs and business modules built on .NET 8 and Angular 17+.</li>
+              <li>Hangfire scheduled jobs for automated system processes.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>.NET 8</span><span>Angular 17+</span><span>SQL Server</span><span>Hangfire</span><span>MS Identity</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-palette project__icon"></i>
+              <span class="project__date">Apr 2025 — Oct 2025</span>
+            </div>
+            <h3 class="project__title">Saudi Society for Arts &amp; Culture</h3>
+            <p class="project__subtitle">Enterprise Management Platform (SASCA)</p>
+            <p class="project__desc">
+              Enterprise modules for request management, HR services, and organizational
+              workflows, integrated with the client's ERP and identity infrastructure.
+            </p>
+            <ul class="project__points">
+              <li>RESTful APIs integrated with Odoo ERP for seamless data synchronization.</li>
+              <li>Active Directory (LDAP) for centralized authentication and user management.</li>
+              <li>Hangfire background processing for scheduled sync and automated operations.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>.NET 8</span><span>Angular 17+</span><span>Odoo</span><span>Active Directory</span><span>Hangfire</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
+              <i class="fa-solid fa-scale-balanced project__icon"></i>
+              <span class="project__date">Jun 2023 — Mar 2025</span>
+            </div>
+            <h3 class="project__title">Bankruptcy Management System</h3>
+            <p class="project__subtitle">Government-integrated case platform</p>
+            <p class="project__desc">
+              A platform for handling bankruptcy cases at scale, with a backend built for
+              high throughput and secure national-platform data exchange.
+            </p>
+            <ul class="project__points">
+              <li>Designed secure data-exchange contracts with the Absher Platform (K.S.A).</li>
               <li>Built dynamic user flows with ASP.NET MVC 4.8 and AJAX.</li>
               <li>Tuned for performance and scale across large case volumes.</li>
             </ul>
@@ -374,17 +455,18 @@
           <article class="project reveal">
             <div class="project__top">
               <i class="fa-solid fa-taxi project__icon"></i>
-              <span class="project__date">2022 — 2023</span>
+              <span class="project__date">Jan 2022 — May 2023</span>
             </div>
             <h3 class="project__title">Dubai Taxi Corporation (DTC)</h3>
+            <p class="project__subtitle">Internal operations platform</p>
             <p class="project__desc">
-              An internal operations platform to manage taxi services for clients and
-              drivers, with live updates and enterprise data sync.
+              An operations platform to manage taxi services for clients and drivers,
+              with live updates and enterprise data sync.
             </p>
             <ul class="project__points">
               <li>Real-time driver and dispatch updates powered by SignalR.</li>
-              <li>JDE integration for synchronized enterprise data.</li>
-              <li>Accommodation-management features for staff and drivers.</li>
+              <li>JDE integration for synchronized enterprise data across platforms.</li>
+              <li>Shared API contracts serving both web and mobile-facing consumers.</li>
             </ul>
             <div class="tags tags--sm">
               <span>ASP.NET Core</span><span>SignalR</span><span>JDE</span>
@@ -393,10 +475,32 @@
 
           <article class="project reveal">
             <div class="project__top">
+              <i class="fa-solid fa-boxes-stacked project__icon"></i>
+              <span class="project__date">Mar 2021 — Nov 2021</span>
+            </div>
+            <h3 class="project__title">Asset Management System</h3>
+            <p class="project__subtitle">API backend for a mobile application</p>
+            <p class="project__desc">
+              A scalable ASP.NET Web API backend powering an asset management mobile app,
+              connecting maintenance companies, traders, and clients.
+            </p>
+            <ul class="project__points">
+              <li>SignalR for instant real-time communication and status synchronization.</li>
+              <li>Shared API models consumed by both web and mobile apps, reducing duplication.</li>
+              <li>SQL Server database design with optimized backend data operations.</li>
+            </ul>
+            <div class="tags tags--sm">
+              <span>ASP.NET Web API</span><span>SignalR</span><span>SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__top">
               <i class="fa-solid fa-handshake-angle project__icon"></i>
-              <span class="project__date">2020 — 2021</span>
+              <span class="project__date">Nov 2020 — Jan 2021</span>
             </div>
             <h3 class="project__title">Xlkhdma Marketplace</h3>
+            <p class="project__subtitle">Craftsmen services platform</p>
             <p class="project__desc">
               A services marketplace connecting craftsmen with customers, focused on
               clear communication and smooth service management.
